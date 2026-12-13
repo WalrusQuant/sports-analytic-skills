@@ -8,7 +8,7 @@
 
 ## Later
 
-A `sports-leader-lab` skill can document the lab connector when that connector exists. It should call `data-sources` for files rather than replacing it.
+A `sports-leader-lab` skill can document the research-lab tools the main [sports-leader MCP connector](https://github.com/WalrusQuant/sports-leader-mcp) has served since [pull request 51](https://github.com/WalrusQuant/sports-leader-mcp/pull/51) (merged 2026-11-27). It should call `data-sources` for files rather than replacing it.
 
 ## Quality bar
 
